@@ -1,0 +1,38 @@
+
+cost c = 0.0
+                       mean_gain      se  share_negative_sites  q20_site_gain  share_treated
+rule                                                                                        
+Treat all                 0.1998  0.0470                0.3671        -0.1244         1.0000
+Pooled CATE               0.1794  0.0432                0.3671        -0.1120         0.9441
+Quantile-robust           0.0132  0.0112                0.4051        -0.0425         0.2001
+Pooled cell mean          0.1998  0.0470                0.3671        -0.1244         1.0000
+Meta-analytic mean        0.1994  0.0470                0.3671        -0.1244         0.9989
+Harm-aware EB (α=0.4)     0.1866  0.0455                0.3671        -0.1244         0.9769
+Harm-aware EB (α=0.3)    -0.0111  0.0060                0.4430        -0.0125         0.0626
+Harm-aware EB (α=0.2)    -0.0023  0.0035                0.2405        -0.0006         0.0086
+
+cost c = 0.15
+                       mean_gain      se  share_negative_sites  q20_site_gain  share_treated
+rule                                                                                        
+Treat all                 0.0498  0.0470                0.4937        -0.2744         1.0000
+Pooled CATE              -0.0089  0.0302                0.5063        -0.2122         0.6794
+Quantile-robust          -0.0039  0.0015                0.5063        -0.0124         0.0135
+Pooled cell mean          0.0264  0.0435                0.4810        -0.2960         0.9063
+Meta-analytic mean       -0.0554  0.0233                0.5443        -0.2065         0.4954
+Harm-aware EB (α=0.4)    -0.0051  0.0049                0.3038        -0.0017         0.0138
+Harm-aware EB (α=0.3)    -0.0011  0.0011                0.1519         0.0000         0.0022
+Harm-aware EB (α=0.2)    -0.0003  0.0003                0.0380         0.0000         0.0007
+
+cost 0.0: share of training sets in which each cell is treated
+                              meta-analytic mean  EB α=0.4  EB α=0.3  EB α=0.2
+non-free lunch, not Afr. Am.                 1.0      1.00      0.02      0.00
+non-free lunch, Afr. Am.                     1.0      0.89      0.16      0.08
+free lunch, not Afr. Am.                     1.0      1.00      0.02      0.00
+free lunch, Afr. Am.                         1.0      0.98      0.14      0.00
+
+cost 0.15: share of training sets in which each cell is treated
+                              meta-analytic mean  EB α=0.4  EB α=0.3  EB α=0.2
+non-free lunch, not Afr. Am.                0.47      0.00      0.00       0.0
+non-free lunch, Afr. Am.                    0.68      0.09      0.02       0.0
+free lunch, not Afr. Am.                    0.36      0.00      0.00       0.0
+free lunch, Afr. Am.                        0.72      0.01      0.00       0.0

@@ -1,0 +1,33 @@
+                           mean_true_gain  share_negative_sites  harm_rate
+rho rule                                                                  
+0.0 Harm-aware EB (α=0.2)          0.0403                0.0000     0.0000
+    Harm-aware EB (α=0.3)          0.0473                0.0000     0.0000
+    Harm-aware EB (α=0.4)          0.0585                0.0000     0.0000
+    Meta-analytic mean             0.0620                0.0000     0.0000
+    Pooled CATE                    0.0511                0.0000     0.0000
+    Pooled cell mean               0.0608                0.0000     0.0000
+    Quantile-robust                0.0585                0.0000     0.0000
+    Treat all                      0.0622                0.0000     0.0000
+1.0 Harm-aware EB (α=0.2)          0.0117                0.1025     0.0947
+    Harm-aware EB (α=0.3)          0.0326                0.1975     0.1075
+    Harm-aware EB (α=0.4)          0.0561                0.2734     0.1166
+    Meta-analytic mean             0.0599                0.3139     0.1498
+    Pooled CATE                    0.0543                0.3418     0.1500
+    Pooled cell mean               0.0614                0.3101     0.1516
+    Quantile-robust                0.0337                0.2506     0.1281
+    Treat all                      0.0659                0.3595     0.1700
+2.0 Harm-aware EB (α=0.2)          0.0016                0.0278     0.2759
+    Harm-aware EB (α=0.3)          0.0260                0.1342     0.1655
+    Harm-aware EB (α=0.4)          0.0429                0.2975     0.2432
+    Meta-analytic mean             0.0580                0.4089     0.2910
+    Pooled CATE                    0.0619                0.4038     0.2796
+    Pooled cell mean               0.0617                0.3975     0.2940
+    Quantile-robust                0.0069                0.1405     0.2544
+    Treat all                      0.0742                0.4101     0.2972
+
+Predicted vs realised probability of a sign reversal in new schools (mean over cells and replicates)
+     predicted  realised
+rho                     
+0.0      0.094     0.026
+1.0      0.179     0.147
+2.0      0.286     0.316

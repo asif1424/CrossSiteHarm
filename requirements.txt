@@ -1,0 +1,6 @@
+# Google Colab provides all of these.
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib

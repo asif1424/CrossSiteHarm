@@ -1,0 +1,6 @@
+                       group  schools    mu  se_mu  sigma    I2   Q_p  p_reversal_new_site  observed_opposite  expected_opposite_if_homogeneous  p_excess_opposite
+                all students       79 0.183  0.046  0.336 0.711 0.000                0.295              0.367                             0.210              0.002
+non-free lunch, not Afr. Am.       60 0.150  0.064  0.383 0.651 0.000                0.350              0.417                             0.309              0.044
+    non-free lunch, Afr. Am.       10 0.167  0.176  0.354 0.466 0.051                0.336              0.500                             0.348              0.245
+    free lunch, not Afr. Am.       49 0.141  0.070  0.350 0.547 0.000                0.346              0.388                             0.337              0.284
+        free lunch, Afr. Am.       28 0.169  0.092  0.393 0.738 0.000                0.338              0.357                             0.257              0.158

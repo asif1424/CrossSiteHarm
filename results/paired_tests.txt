@@ -1,0 +1,7 @@
+                                comparison    diff       t      p  share_sites_A_better  p_holm
+Harm-aware EB (α=0.3) − Meta-analytic mean  0.0543  2.3569 0.0209                0.5443  0.0837
+       Harm-aware EB (α=0.3) − Pooled CATE  0.0078  0.2591 0.7963                0.5063  1.0000
+         Harm-aware EB (α=0.3) − Treat all -0.0509 -1.0855 0.2811                0.4937  0.8432
+                   Pooled CATE − Treat all -0.0587 -2.4654 0.0159                0.4177  0.0794
+             Quantile-robust − Pooled CATE  0.0050  0.1698 0.8656                0.5063  1.0000
+     Meta-analytic mean − Pooled cell mean -0.0818 -3.2247 0.0018                0.4304  0.0111

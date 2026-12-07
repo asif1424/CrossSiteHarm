@@ -1,0 +1,10 @@
+STAR: 11,598 students in the data set; analysis sample 5,765 kindergarten students in 79 schools (0 students in schools without both arms removed)
+small class: 0.300 of students; students per school: median 66 (range 34–136)
+                              students  small_class  schools
+non-free lunch, not Afr. Am.      2630        0.302       64
+non-free lunch, Afr. Am.           351        0.342       50
+free lunch, not Afr. Am.          1286        0.311       62
+free lunch, Afr. Am.              1498        0.279       59
+difference in means (small − regular): 0.192 control-group SD; mean AIPW score: 0.220
+
+sanity checks passed: AIPW mean 0.500 (truth 0.500); DL sigma 0.231 (truth 0.25); conformal coverage 0.817 (target ≥ 0.8)

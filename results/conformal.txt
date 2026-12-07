@@ -1,0 +1,11 @@
+                      real (estimated gain)          semi-synthetic                       
+                                      bound coverage          bound coverage coverage_true
+rule                                                                                      
+Treat all                            -0.323    0.821         -0.237    0.803         0.924
+Pooled CATE                          -0.257    0.827         -0.180    0.823         0.933
+Quantile-robust                      -0.037    0.926         -0.112    0.865         0.966
+Pooled cell mean                     -0.298    0.820         -0.202    0.828         0.941
+Meta-analytic mean                   -0.241    0.839         -0.170    0.809         0.941
+Harm-aware EB (α=0.4)                -0.069    0.891         -0.092    0.793         0.923
+Harm-aware EB (α=0.3)                -0.007    0.974         -0.045    0.825         0.928
+Harm-aware EB (α=0.2)                -0.003    0.993         -0.027    0.893         0.956
